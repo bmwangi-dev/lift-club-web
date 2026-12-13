@@ -1,0 +1,2 @@
+{ "appId": "ke.liftclub.app", "appName": "Lift Club", "webDir": "dist",
+  "android": { "backgroundColor": "#0b2016" } }

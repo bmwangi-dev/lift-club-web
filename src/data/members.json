@@ -1,0 +1,19 @@
+{
+  "staff": { "pin": "1234", "name": "Front Desk" },
+  "members": [
+    { "id": "LC-1001", "name": "Amina Wanjiru", "phone": "0712345678", "email": "amina@example.com", "plan": "month",   "start": "2026-12-01", "expires": "2026-12-31", "status": "active" },
+    { "id": "LC-1002", "name": "Brian Otieno",  "phone": "0723456789", "email": "brian@example.com", "plan": "year",    "start": "2026-03-10", "expires": "2027-03-10", "status": "active" },
+    { "id": "LC-1003", "name": "Faith Mutheu",  "phone": "0734567890", "email": "faith@example.com", "plan": "month",   "start": "2026-11-05", "expires": "2026-12-05", "status": "active" },
+    { "id": "LC-1004", "name": "Kevin Kamau",   "phone": "0745678901", "email": "kevin@example.com", "plan": "quarter", "start": "2026-10-01", "expires": "2026-12-30", "status": "suspended" },
+    { "id": "LC-1005", "name": "Zawadi Achieng","phone": "0756789012", "email": "zawadi@example.com","plan": "week",    "start": "2026-12-10", "expires": "2026-12-17", "status": "pending" }
+  ],
+  "payments": [
+    { "id": "P-1", "memberId": "LC-1001", "plan": "month", "amount": 6000,  "method": "M-Pesa", "ref": "SLK4J2P9QX", "date": "2026-12-01", "status": "confirmed" },
+    { "id": "P-2", "memberId": "LC-1002", "plan": "year",  "amount": 57600, "method": "M-Pesa", "ref": "RJB8M3T1ZA", "date": "2026-03-10", "status": "confirmed" },
+    { "id": "P-3", "memberId": "LC-1005", "plan": "week",  "amount": 1500,  "method": "M-Pesa", "ref": "TLC9X7K2WD", "date": "2026-12-10", "status": "pending" }
+  ],
+  "checkins": [
+    { "memberId": "LC-1001", "at": "2026-12-12T06:12:00" },
+    { "memberId": "LC-1002", "at": "2026-12-12T17:40:00" }
+  ]
+}

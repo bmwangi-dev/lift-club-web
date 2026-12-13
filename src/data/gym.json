@@ -1,0 +1,27 @@
+{
+  "equipment": [
+    { "key": "barbell",  "title": "Olympic Barbells & Plates", "text": "Calibrated bumper plates, 6 platforms and a full rack line-up." },
+    { "key": "dumbbell", "title": "Dumbbells 2–60 kg",         "text": "Rubber-hex pairs in 2 kg steps. Never wait for a set." },
+    { "key": "ropes",    "title": "Battle Ropes",              "text": "Heavy 15 m ropes for conditioning that torches fat fast." },
+    { "key": "kettlebell","title": "Kettlebells 4–40 kg",      "text": "Swings, snatches, carries. Strength with a heartbeat." },
+    { "key": "rig",      "title": "Rigs & Pull-up Frames",     "text": "Rings, bars and monkey bars for real bodyweight strength." },
+    { "key": "wallball", "title": "Wall Balls & Plyo Boxes",   "text": "Power, jump and engine work built into every floor zone." }
+  ],
+  "programs": [
+    { "name": "Strength Foundations", "time": "Mon · Wed · Fri 6:00", "level": "Beginner" },
+    { "name": "Lift Club Burn",       "time": "Tue · Thu 18:30",      "level": "All levels" },
+    { "name": "Powerlifting Lab",     "time": "Sat 9:00",             "level": "Intermediate" },
+    { "name": "Conditioning Rounds",  "time": "Mon · Thu 19:30",      "level": "All levels" }
+  ],
+  "quotes": [
+    { "q": "I stopped queueing at reception and started lifting. The QR check-in alone is worth it.", "n": "Amina W.", "t": "Member, 8 months" },
+    { "q": "Down 14 kg in 5 months. The coaches know your name and your numbers.", "n": "Brian O.", "t": "Annual member" },
+    { "q": "Clean, loud in the right way, and the app renews my plan in 20 seconds.", "n": "Faith M.", "t": "Member, 1 year" }
+  ],
+  "faq": [
+    { "q": "How do I join?", "a": "Install the Lift Club app, create your profile, pick a plan and pay with M-Pesa. Your personal QR code is ready the moment the front desk confirms payment." },
+    { "q": "How do I get in each day?", "a": "Show your QR code at the entrance. Staff scan it and confirm your plan in a second." },
+    { "q": "Can I pause or cancel?", "a": "Speak to the front desk to suspend a membership. Plans do not auto-renew; you renew in the app when you are ready." },
+    { "q": "Is there a day pass?", "a": "Yes, KSh 300 for a single visit. Monthly members pay just KSh 200 a day, so staying is cheaper." }
+  ]
+}

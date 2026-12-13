@@ -1,0 +1,7 @@
+[
+  { "id": "day",     "name": "Day Pass",  "days": 1,   "price": 300,   "perDay": 300,  "note": "Pro-rata is KSh 200/day (6,000 ÷ 30); day pass carries a walk-in premium." },
+  { "id": "week",    "name": "Weekly",    "days": 7,   "price": 1500,  "perDay": 214,  "note": "Pro-rata KSh 1,400; rounded to 1,500." },
+  { "id": "month",   "name": "Monthly",   "days": 30,  "price": 6000,  "perDay": 200,  "note": "The base rate. Everything else is calculated from this.", "popular": true },
+  { "id": "quarter", "name": "Quarterly", "days": 90,  "price": 16200, "perDay": 180,  "note": "3 × 6,000 = 18,000 less 10%.", "save": "10%" },
+  { "id": "year",    "name": "Annual",    "days": 365, "price": 57600, "perDay": 158,  "note": "12 × 6,000 = 72,000 less 20% (2.4 months free).", "save": "20%" }
+]
